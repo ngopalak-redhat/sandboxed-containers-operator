@@ -69,6 +69,10 @@ Contributions are most welcome!! Please check out our [contributing guide](./CON
 
 For development setup and build instructions, please see the [development documentation](./docs/DEVELOPMENT.md).
 
+Non-routine work starts with a short design document in
+[docs/enhancements](./docs/enhancements/README.md), reviewed in a pull request
+before implementation.
+
 ## Demos
 
 You can find various demos in the following [youtube channel](https://www.youtube.com/channel/UC6PCt2zbug9cF4SpnMrE68A).

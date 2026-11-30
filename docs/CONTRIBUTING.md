@@ -7,6 +7,7 @@ Thank you for your interest in contributing to the OpenShift Sandboxed Container
 - [Getting Started](#getting-started)
 - [Commit Message Format](#commit-message-format)
 - [Pull Request Process](#pull-request-process)
+- [Enhancement Proposals](#enhancement-proposals)
 - [Development Workflow](#development-workflow)
 - [Code Review](#code-review)
 
@@ -147,6 +148,26 @@ Signed-off-by: Alice Writer <alice@example.com>
    - No merge conflicts
 
 7. **Request reviews** from maintainers and address feedback promptly (see [code review](#code-review))
+
+## Enhancement Proposals
+
+Non-routine work - new features, API changes to `KataConfig`, work that spans
+components or teams, upstream ingestion decisions, and significant technical
+debt investments - starts with a short design document reviewed asynchronously
+in a pull request.
+
+1. Create a Feature or Epic in the [KATA Jira project](https://redhat.atlassian.net/jira/software/c/projects/KATA/summary).
+2. Copy [docs/enhancements/TEMPLATE.md](./enhancements/TEMPLATE.md) to
+   `docs/enhancements/<target-release>/<short-kebab-case-title>.md` and open a
+   draft pull request early.
+3. Iterate in the pull request: fill in the motivation and proposal first, then
+   the rest of the sections as the design settles.
+4. Set `status: implementable` and merge once the design is agreed and approved,
+   then link the document from the Jira item and the implementation pull requests.
+
+See [docs/enhancements/README.md](./enhancements/README.md) for the full process,
+status lifecycle, and guidance for upstream-dominated areas. Bug fixes,
+dependency bumps, and CI maintenance do not need an enhancement.
 
 ## Development Workflow
 
